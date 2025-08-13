@@ -1,0 +1,11 @@
+id,name,class,maths,science,social,english,french,art,email,address
+1001,Amit Sharma,10,85,92,78,67,82,64,amit@example.com,delhi
+1002,Neha Verma,10,75,89,82,75,63,75,neha@example.com,chennai
+1003,Ravi Kumar,9,65,72,70,73,63,53,ravi@example.com,andra pradesh
+1004,Krishna,12,72,68,76,73,63,94,krishna@example.com,hyderabad
+1005,Ryan,10,74,76,72,84,73,52,ryan@example.com,hyderabad
+1006,Diva,9,65,75,73,63,74,63,diva@example.com,hyderabad
+1007,Ryna,11,54,56,74,62,84,52,ryna@example.com,hyderabad
+1008,Money,8,82,75,74,73,84,41,money@example.com,maharastra
+1009,lakshmi,11,85,76,73,62,83,63,lakshmi@example.com,andra pradesh
+1010,Cole,12,65,54,48,73,84,74,cole@example.com,hyderabad
